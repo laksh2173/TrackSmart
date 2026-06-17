@@ -105,8 +105,6 @@ http://localhost:9090
 
 ## Screenshots
 
-Add screenshots of:
-
 <img width="939" height="639" alt="image" src="https://github.com/user-attachments/assets/67f39fd0-2b54-47eb-b077-0229b61de51d" />
 <img width="939" height="424" alt="image" src="https://github.com/user-attachments/assets/0a4667e9-bc51-4d45-a258-217cec13277e" />
 
